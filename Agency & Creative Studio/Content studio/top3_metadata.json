@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Content studio",
+  "website_url": "https://dribbble.com/search/content-studio-website-design",
+  "missing_metrics_count": 17,
+  "total_ranked": 36,
+  "total_likes": 3315,
+  "total_views": 929830,
+  "baseline_rate": 0.003565,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_001_558a6a3176_likes=95&views=3.1k.png",
+      "likes": 95,
+      "views": 3100,
+      "like_rate": 0.030645,
+      "wilson_lb_95": 0.025135,
+      "reach_score": 39.53,
+      "quality_score": 100.0,
+      "true_traction_score": 62.87,
+      "lift_diagnostic": 7.083,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/17554374/file/original-8ca7ccdb3d158b168036e458fd87e2df.png?resize=840x&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_030_f845988928_likes=189&views=30.4k.png",
+      "likes": 189,
+      "views": 30400,
+      "like_rate": 0.006217,
+      "wilson_lb_95": 0.005394,
+      "reach_score": 80.01,
+      "quality_score": 39.06,
+      "true_traction_score": 55.91,
+      "lift_diagnostic": 1.798,
+      "profile": "High-Reach",
+      "source_url": "https://cdn.dribbble.com/userupload/49350557/file/82068912dc949368c4c75dd2bb9f9120.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_013_68f12571d2_likes=40&views=1.9k.png",
+      "likes": 40,
+      "views": 1900,
+      "like_rate": 0.021053,
+      "wilson_lb_95": 0.015498,
+      "reach_score": 30.85,
+      "quality_score": 100.0,
+      "true_traction_score": 55.54,
+      "lift_diagnostic": 4.638,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/49217320/file/f9e72442284d2577c174c12da385aa16.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

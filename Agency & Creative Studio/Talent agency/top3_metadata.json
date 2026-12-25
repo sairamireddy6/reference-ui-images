@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Talent agency",
+  "website_url": "https://dribbble.com/search/talent-agency-website-design",
+  "missing_metrics_count": 14,
+  "total_ranked": 36,
+  "total_likes": 6479,
+  "total_views": 1840953,
+  "baseline_rate": 0.003519,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_015_be22cfa9fa_likes=552&views=75.1k.png",
+      "likes": 552,
+      "views": 75100,
+      "like_rate": 0.00735,
+      "wilson_lb_95": 0.006764,
+      "reach_score": 90.3,
+      "quality_score": 93.77,
+      "true_traction_score": 92.02,
+      "lift_diagnostic": 2.108,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/49635280/file/still-9d9f60d454178c9b7832eaf81b231647.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_013_49fa24107b_likes=154&views=15k.png",
+      "likes": 154,
+      "views": 15000,
+      "like_rate": 0.010267,
+      "wilson_lb_95": 0.008774,
+      "reach_score": 64.47,
+      "quality_score": 100.0,
+      "true_traction_score": 80.29,
+      "lift_diagnostic": 2.95,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/45579888/file/5d628207cf33caa51b31945876d5815c.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_017_b28685b564_likes=115&views=11.2k.png",
+      "likes": 115,
+      "views": 11200,
+      "like_rate": 0.010268,
+      "wilson_lb_95": 0.008562,
+      "reach_score": 59.78,
+      "quality_score": 100.0,
+      "true_traction_score": 77.32,
+      "lift_diagnostic": 2.952,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/45608065/file/8bad60fbbf65790ad1b92a574e7abaca.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

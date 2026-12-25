@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Animation studio",
+  "website_url": "https://dribbble.com/search/animation-studio-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 7083,
+  "total_views": 2559357,
+  "baseline_rate": 0.002767,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_015_ced3d682ab_likes=200&views=15.1k.png",
+      "likes": 200,
+      "views": 15100,
+      "like_rate": 0.013245,
+      "wilson_lb_95": 0.011541,
+      "reach_score": 60.82,
+      "quality_score": 100.0,
+      "true_traction_score": 77.99,
+      "lift_diagnostic": 4.386,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47562057/file/a2d9e9a8c78ef1c8f569c58d3cfbfbef.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_036_88efecf3af_likes=580&views=150k.png",
+      "likes": 580,
+      "views": 150000,
+      "like_rate": 0.003867,
+      "wilson_lb_95": 0.003565,
+      "reach_score": 92.05,
+      "quality_score": 55.32,
+      "true_traction_score": 71.36,
+      "lift_diagnostic": 1.147,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48011955/file/still-deface430df290262c1151975ed194c7.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_035_bf5a4dafab_likes=504&views=128k.png",
+      "likes": 504,
+      "views": 128000,
+      "like_rate": 0.003938,
+      "wilson_lb_95": 0.003609,
+      "reach_score": 89.89,
+      "quality_score": 56.01,
+      "true_traction_score": 70.95,
+      "lift_diagnostic": 1.177,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49253514/file/still-d28fd345c2c8fda806aa2168a1850e0e.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

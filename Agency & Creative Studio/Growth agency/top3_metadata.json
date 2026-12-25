@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Growth agency",
+  "website_url": "https://dribbble.com/search/growth-agency-website-design",
+  "missing_metrics_count": 19,
+  "total_ranked": 36,
+  "total_likes": 2110,
+  "total_views": 458338,
+  "baseline_rate": 0.004604,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_006_c2f99fe1a9_likes=215&views=17.6k.png",
+      "likes": 215,
+      "views": 17600,
+      "like_rate": 0.012216,
+      "wilson_lb_95": 0.010696,
+      "reach_score": 86.1,
+      "quality_score": 96.5,
+      "true_traction_score": 91.15,
+      "lift_diagnostic": 3.554,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/44130612/file/original-2079e0bb8fa52abe92f5b1fe1eb3d12f.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_002_5a7f7b10bc_likes=57&views=3.6k.png",
+      "likes": 57,
+      "views": 3600,
+      "like_rate": 0.015833,
+      "wilson_lb_95": 0.012241,
+      "reach_score": 56.81,
+      "quality_score": 100.0,
+      "true_traction_score": 75.37,
+      "lift_diagnostic": 4.293,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49451420/file/still-09aab1253da3d58c93bcad7f82d0e600.png?resize=840x&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_033_3726553dd4_likes=136&views=16.1k.png",
+      "likes": 136,
+      "views": 16100,
+      "like_rate": 0.008447,
+      "wilson_lb_95": 0.007146,
+      "reach_score": 84.45,
+      "quality_score": 64.29,
+      "true_traction_score": 73.69,
+      "lift_diagnostic": 2.448,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47727299/file/555e90882afa195f502fe4ffadba6cd4.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

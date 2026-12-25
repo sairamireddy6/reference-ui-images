@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "No-code agency",
+  "website_url": "https://dribbble.com/search/no-code-agency-website-design",
+  "missing_metrics_count": 14,
+  "total_ranked": 36,
+  "total_likes": 5285,
+  "total_views": 1892581,
+  "baseline_rate": 0.002792,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_018_be22cfa9fa_likes=552&views=75.1k.png",
+      "likes": 552,
+      "views": 75100,
+      "like_rate": 0.00735,
+      "wilson_lb_95": 0.006764,
+      "reach_score": 84.88,
+      "quality_score": 69.54,
+      "true_traction_score": 76.83,
+      "lift_diagnostic": 2.298,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49635280/file/still-9d9f60d454178c9b7832eaf81b231647.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_006_28c632440b_likes=158&views=15.1k.png",
+      "likes": 158,
+      "views": 15100,
+      "like_rate": 0.010464,
+      "wilson_lb_95": 0.008961,
+      "reach_score": 56.69,
+      "quality_score": 92.42,
+      "true_traction_score": 72.39,
+      "lift_diagnostic": 3.376,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47281450/file/3c0375f0a08c24b519335dea1c706974.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_024_e638d68f0e_likes=140&views=23.6k.png",
+      "likes": 140,
+      "views": 23600,
+      "like_rate": 0.005932,
+      "wilson_lb_95": 0.00503,
+      "reach_score": 64.54,
+      "quality_score": 51.47,
+      "true_traction_score": 57.64,
+      "lift_diagnostic": 1.898,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49973622/file/c1162a659c4d10bb76555ef4e15b5d3c.png?crop=0x0-2400x1800&resize=2048x1536&vertical=center"
+    }
+  ]
+}

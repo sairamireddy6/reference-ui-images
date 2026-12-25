@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Architecture studio",
+  "website_url": "https://dribbble.com/search/architecture-studio-website-design",
+  "missing_metrics_count": 21,
+  "total_ranked": 36,
+  "total_likes": 1448,
+  "total_views": 317708,
+  "baseline_rate": 0.004558,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_036_5b9889d6a3_likes=18&views=162.png",
+      "likes": 18,
+      "views": 162,
+      "like_rate": 0.111111,
+      "wilson_lb_95": 0.071447,
+      "reach_score": 17.17,
+      "quality_score": 55.49,
+      "true_traction_score": 30.86,
+      "lift_diagnostic": 4.628,
+      "profile": "Low Reach",
+      "source_url": "https://cdn.dribbble.com/userupload/49762998/file/ff7b62b9ffb51081119862a8a55d9b16.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_035_e7a0b1e711_likes=17&views=85.png",
+      "likes": 17,
+      "views": 85,
+      "like_rate": 0.2,
+      "wilson_lb_95": 0.128789,
+      "reach_score": 7.87,
+      "quality_score": 100.0,
+      "true_traction_score": 28.05,
+      "lift_diagnostic": 5.929,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/49881116/file/ba7f697296ad63f4c23fb640a62e586d.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_034_557504602b_likes=16&views=90.png",
+      "likes": 16,
+      "views": 90,
+      "like_rate": 0.177778,
+      "wilson_lb_95": 0.112496,
+      "reach_score": 8.69,
+      "quality_score": 87.39,
+      "true_traction_score": 27.55,
+      "lift_diagnostic": 5.432,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/49846436/file/aca71a3d58b7de538da34b7b971845e2.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

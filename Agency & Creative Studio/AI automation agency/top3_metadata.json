@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "AI automation agency",
+  "website_url": "https://dribbble.com/search/ai-automation-agency-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 1151,
+  "total_views": 316992,
+  "baseline_rate": 0.003631,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_006_3ae24afe3b_likes=217&views=14.6k.png",
+      "likes": 217,
+      "views": 14600,
+      "like_rate": 0.014863,
+      "wilson_lb_95": 0.013024,
+      "reach_score": 86.71,
+      "quality_score": 100.0,
+      "true_traction_score": 93.12,
+      "lift_diagnostic": 5.507,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/47559502/file/5928977489699d62ee98597602649d7c.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_020_f19df7beb8_likes=64&views=8.8k.png",
+      "likes": 64,
+      "views": 8800,
+      "like_rate": 0.007273,
+      "wilson_lb_95": 0.0057,
+      "reach_score": 76.87,
+      "quality_score": 100.0,
+      "true_traction_score": 87.67,
+      "lift_diagnostic": 2.694,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/47801844/file/f327c035517e5dc899142bbc026e229f.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_027_60c63f0f4e_likes=48&views=6.9k.png",
+      "likes": 48,
+      "views": 6900,
+      "like_rate": 0.006957,
+      "wilson_lb_95": 0.005251,
+      "reach_score": 72.14,
+      "quality_score": 97.91,
+      "true_traction_score": 84.04,
+      "lift_diagnostic": 2.576,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/47064422/file/81fa505656935fda45134c44e7a2d277.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

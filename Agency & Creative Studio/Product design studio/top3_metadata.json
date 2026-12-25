@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Product design studio",
+  "website_url": "https://dribbble.com/search/product-design-studio-website-design",
+  "missing_metrics_count": 20,
+  "total_ranked": 36,
+  "total_likes": 6026,
+  "total_views": 2469836,
+  "baseline_rate": 0.00244,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_017_5d663046ee_likes=309&views=41.5k.png",
+      "likes": 309,
+      "views": 41500,
+      "like_rate": 0.007446,
+      "wilson_lb_95": 0.006663,
+      "reach_score": 71.32,
+      "quality_score": 89.85,
+      "true_traction_score": 80.05,
+      "lift_diagnostic": 2.42,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/46582379/file/585145ad3106289f788d1e0663646400.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_031_3ba448bebe_likes=389&views=55.9k.png",
+      "likes": 389,
+      "views": 55900,
+      "like_rate": 0.006959,
+      "wilson_lb_95": 0.006303,
+      "reach_score": 75.51,
+      "quality_score": 84.64,
+      "true_traction_score": 79.95,
+      "lift_diagnostic": 2.375,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/49864597/file/1e480354932c6b70b2dd913d76a78ee4.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_034_63f02f1473_likes=465&views=74.6k.png",
+      "likes": 465,
+      "views": 74600,
+      "like_rate": 0.006233,
+      "wilson_lb_95": 0.005693,
+      "reach_score": 79.58,
+      "quality_score": 75.83,
+      "true_traction_score": 77.68,
+      "lift_diagnostic": 2.23,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/48681280/file/0ae5edcaacc7d528ed0367713a328cf5.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

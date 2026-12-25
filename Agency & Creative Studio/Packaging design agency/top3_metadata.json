@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Packaging design agency",
+  "website_url": "https://dribbble.com/search/packaging-design-agency-website-design",
+  "missing_metrics_count": 16,
+  "total_ranked": 36,
+  "total_likes": 9875,
+  "total_views": 8266082,
+  "baseline_rate": 0.001195,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_013_be22cfa9fa_likes=552&views=75.1k.png",
+      "likes": 552,
+      "views": 75100,
+      "like_rate": 0.00735,
+      "wilson_lb_95": 0.006764,
+      "reach_score": 54.39,
+      "quality_score": 92.54,
+      "true_traction_score": 70.95,
+      "lift_diagnostic": 2.884,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49635280/file/still-9d9f60d454178c9b7832eaf81b231647.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_024_b1d07efd97_likes=444&views=71.6k.png",
+      "likes": 444,
+      "views": 71600,
+      "like_rate": 0.006201,
+      "wilson_lb_95": 0.005652,
+      "reach_score": 53.6,
+      "quality_score": 77.03,
+      "true_traction_score": 64.25,
+      "lift_diagnostic": 2.377,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48968761/file/still-056929252b3d21a9e900d989010866f0.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_023_df2d7e06aa_likes=535&views=103k.png",
+      "likes": 535,
+      "views": 103000,
+      "like_rate": 0.005194,
+      "wilson_lb_95": 0.004773,
+      "reach_score": 59.61,
+      "quality_score": 64.76,
+      "true_traction_score": 62.13,
+      "lift_diagnostic": 2.375,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47783240/file/still-29bc26690445c2a636dc1bbebbd63c02.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

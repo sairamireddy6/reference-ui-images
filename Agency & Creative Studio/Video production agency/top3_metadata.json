@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Video production agency",
+  "website_url": "https://dribbble.com/search/video-production-agency-website-design",
+  "missing_metrics_count": 21,
+  "total_ranked": 36,
+  "total_likes": 3787,
+  "total_views": 1218853,
+  "baseline_rate": 0.003107,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_022_be22cfa9fa_likes=552&views=75.1k.png",
+      "likes": 552,
+      "views": 75100,
+      "like_rate": 0.00735,
+      "wilson_lb_95": 0.006764,
+      "reach_score": 90.36,
+      "quality_score": 83.89,
+      "true_traction_score": 87.07,
+      "lift_diagnostic": 2.748,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/49635280/file/still-9d9f60d454178c9b7832eaf81b231647.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_035_d873cac819_likes=159&views=12.4k.png",
+      "likes": 159,
+      "views": 12400,
+      "like_rate": 0.012823,
+      "wilson_lb_95": 0.010988,
+      "reach_score": 61.78,
+      "quality_score": 100.0,
+      "true_traction_score": 78.6,
+      "lift_diagnostic": 4.273,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47409096/file/cae2de53e5d0a83826fdcc9f365ca52f.png?crop=0x0-1689x1267&resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_033_e638d68f0e_likes=140&views=23.6k.png",
+      "likes": 140,
+      "views": 23600,
+      "like_rate": 0.005932,
+      "wilson_lb_95": 0.00503,
+      "reach_score": 71.99,
+      "quality_score": 62.38,
+      "true_traction_score": 67.01,
+      "lift_diagnostic": 2.06,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49973622/file/c1162a659c4d10bb76555ef4e15b5d3c.png?crop=0x0-2400x1800&resize=2048x1536&vertical=center"
+    }
+  ]
+}

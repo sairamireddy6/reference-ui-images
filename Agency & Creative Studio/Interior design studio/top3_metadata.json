@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Interior design studio",
+  "website_url": "https://dribbble.com/search/interior-design-studio-website-design",
+  "missing_metrics_count": 19,
+  "total_ranked": 36,
+  "total_likes": 2396,
+  "total_views": 674094,
+  "baseline_rate": 0.003554,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_023_94a95fe7ff_likes=82&views=11.2k.png",
+      "likes": 82,
+      "views": 11200,
+      "like_rate": 0.007321,
+      "wilson_lb_95": 0.005903,
+      "reach_score": 69.77,
+      "quality_score": 97.93,
+      "true_traction_score": 82.66,
+      "lift_diagnostic": 2.074,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49838902/file/df5f6d35ddc9598303a6657b1a83cc7f.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_030_20cbc93265_likes=98&views=9.4k.png",
+      "likes": 98,
+      "views": 9400,
+      "like_rate": 0.010426,
+      "wilson_lb_95": 0.008563,
+      "reach_score": 66.82,
+      "quality_score": 100.0,
+      "true_traction_score": 81.74,
+      "lift_diagnostic": 2.971,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47948042/file/still-c4e26fb9a0094deb2e37f889908c48a6.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_019_77802b6a91_likes=71&views=8.8k.png",
+      "likes": 71,
+      "views": 8800,
+      "like_rate": 0.008068,
+      "wilson_lb_95": 0.006402,
+      "reach_score": 65.71,
+      "quality_score": 100.0,
+      "true_traction_score": 81.06,
+      "lift_diagnostic": 2.305,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48965127/file/af989f972bf87e4aaaaa5a0f9bef7518.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

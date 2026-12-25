@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "Agency & Creative Studio",
+  "concept": "Marketing agency",
+  "website_url": "https://dribbble.com/search/marketing-agency-website-design",
+  "missing_metrics_count": 14,
+  "total_ranked": 36,
+  "total_likes": 3341,
+  "total_views": 1302018,
+  "baseline_rate": 0.002566,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_029_cb7dea9d24_likes=126&views=13.3k.png",
+      "likes": 126,
+      "views": 13300,
+      "like_rate": 0.009474,
+      "wilson_lb_95": 0.007963,
+      "reach_score": 75.04,
+      "quality_score": 99.29,
+      "true_traction_score": 86.32,
+      "lift_diagnostic": 2.793,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/43303623/file/original-57316cc40b5a1e67a1275a6fba66dde1.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_024_d393e58183_likes=109&views=6.9k.png",
+      "likes": 109,
+      "views": 6900,
+      "like_rate": 0.015797,
+      "wilson_lb_95": 0.013113,
+      "reach_score": 62.54,
+      "quality_score": 100.0,
+      "true_traction_score": 79.09,
+      "lift_diagnostic": 4.327,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/46406810/file/77674ccc569f77f218c24b21fae98b7f.png?crop=0x92-1400x1142&resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_012_ea6b429fe5_likes=42&views=3.8k.png",
+      "likes": 42,
+      "views": 3800,
+      "like_rate": 0.011053,
+      "wilson_lb_95": 0.008187,
+      "reach_score": 51.19,
+      "quality_score": 100.0,
+      "true_traction_score": 71.55,
+      "lift_diagnostic": 2.831,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49498133/file/1110f5be332f8cf1073b2491398c9ce3.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}
