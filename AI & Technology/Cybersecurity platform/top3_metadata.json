@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Cybersecurity platform",
+  "website_url": "https://dribbble.com/search/cybersecurity-platform-website-design",
+  "missing_metrics_count": 18,
+  "total_ranked": 36,
+  "total_likes": 3666,
+  "total_views": 1477677,
+  "baseline_rate": 0.002481,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_032_8ecb6af8e0_likes=131&views=15.1k.png",
+      "likes": 131,
+      "views": 15100,
+      "like_rate": 0.008675,
+      "wilson_lb_95": 0.007316,
+      "reach_score": 57.41,
+      "quality_score": 38.18,
+      "true_traction_score": 46.82,
+      "lift_diagnostic": 2.15,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/48542774/file/still-e761527dd2641917f488bbce6ab79dbd.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_034_c9278eafd1_likes=172&views=26.7k.png",
+      "likes": 172,
+      "views": 26700,
+      "like_rate": 0.006442,
+      "wilson_lb_95": 0.005551,
+      "reach_score": 69.42,
+      "quality_score": 28.21,
+      "true_traction_score": 44.25,
+      "lift_diagnostic": 1.987,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/49657684/file/still-23ab2bf3b1ed629f4fbe969e8e745ec8.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_015_ea6b03a255_likes=99&views=11.4k.png",
+      "likes": 99,
+      "views": 11400,
+      "like_rate": 0.008684,
+      "wilson_lb_95": 0.007139,
+      "reach_score": 51.49,
+      "quality_score": 37.18,
+      "true_traction_score": 43.75,
+      "lift_diagnostic": 1.932,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/47450383/file/391d0d51dd229be5b2f1307148e10fcf.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

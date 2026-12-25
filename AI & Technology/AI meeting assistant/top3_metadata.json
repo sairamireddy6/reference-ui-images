@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI meeting assistant",
+  "website_url": "https://dribbble.com/search/ai-meeting-assistant-website-design",
+  "missing_metrics_count": 19,
+  "total_ranked": 36,
+  "total_likes": 4539,
+  "total_views": 2589899,
+  "baseline_rate": 0.001753,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_006_2a78a3d39e_likes=171&views=22.2k.jpg",
+      "likes": 171,
+      "views": 22200,
+      "like_rate": 0.007703,
+      "wilson_lb_95": 0.006635,
+      "reach_score": 68.9,
+      "quality_score": 72.56,
+      "true_traction_score": 70.71,
+      "lift_diagnostic": 2.101,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/46003750/file/76132ad54997b5d2fd88685f7f3baca1.jpg?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_028_f4881f04a3_likes=65&views=5.1k.png",
+      "likes": 65,
+      "views": 5100,
+      "like_rate": 0.012745,
+      "wilson_lb_95": 0.010013,
+      "reach_score": 48.17,
+      "quality_score": 100.0,
+      "true_traction_score": 69.4,
+      "lift_diagnostic": 2.58,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/45221842/file/ca2e6e9eb3decde92bec2c4c7601dd9c.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_001_350bf5d39d_likes=230&views=34.5k.jpg",
+      "likes": 230,
+      "views": 34500,
+      "like_rate": 0.006667,
+      "wilson_lb_95": 0.005861,
+      "reach_score": 75.12,
+      "quality_score": 64.1,
+      "true_traction_score": 69.39,
+      "lift_diagnostic": 1.988,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48040175/file/0aace1bd7d9d779ed8dd4c3e1105b93f.jpg?resize=840x&vertical=center"
+    }
+  ]
+}

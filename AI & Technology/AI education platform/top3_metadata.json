@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI education platform",
+  "website_url": "https://dribbble.com/search/ai-education-platform-website-design",
+  "missing_metrics_count": 23,
+  "total_ranked": 36,
+  "total_likes": 3882,
+  "total_views": 1441500,
+  "baseline_rate": 0.002693,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_026_495e17b547_likes=201&views=31.1k.jpg",
+      "likes": 201,
+      "views": 31100,
+      "like_rate": 0.006463,
+      "wilson_lb_95": 0.005631,
+      "reach_score": 66.05,
+      "quality_score": 87.66,
+      "true_traction_score": 76.09,
+      "lift_diagnostic": 2.588,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/17418910/file/original-6505c5d529a1ea5ac372f515698b5158.jpg?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_011_97ea2120e5_likes=247&views=50.3k.png",
+      "likes": 247,
+      "views": 50300,
+      "like_rate": 0.004911,
+      "wilson_lb_95": 0.004336,
+      "reach_score": 76.92,
+      "quality_score": 65.76,
+      "true_traction_score": 71.12,
+      "lift_diagnostic": 2.07,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48258936/file/7fc10d28ca5c27e8271bff715794a199.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_035_13a265301f_likes=131&views=18.8k.jpg",
+      "likes": 131,
+      "views": 18800,
+      "like_rate": 0.006968,
+      "wilson_lb_95": 0.005876,
+      "reach_score": 54.67,
+      "quality_score": 91.79,
+      "true_traction_score": 70.84,
+      "lift_diagnostic": 2.644,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47858798/file/432802d91d91ba63dd453dde722fe721.jpg?resize=2048x1536&vertical=center"
+    }
+  ]
+}

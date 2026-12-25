@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Data science platform",
+  "website_url": "https://dribbble.com/search/data-science-platform-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 8717,
+  "total_views": 5255200,
+  "baseline_rate": 0.001659,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_036_2ddce9d4d2_likes=280&views=57.5k.png",
+      "likes": 280,
+      "views": 57500,
+      "like_rate": 0.00487,
+      "wilson_lb_95": 0.004333,
+      "reach_score": 41.41,
+      "quality_score": 66.97,
+      "true_traction_score": 52.66,
+      "lift_diagnostic": 1.554,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/49025083/file/still-1237e03fb717963961c349ec473c7f54.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_030_5ff1a8cb2a_likes=231&views=39.3k.png",
+      "likes": 231,
+      "views": 39300,
+      "like_rate": 0.005878,
+      "wilson_lb_95": 0.005169,
+      "reach_score": 32.43,
+      "quality_score": 82.77,
+      "true_traction_score": 51.81,
+      "lift_diagnostic": 1.552,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/48949829/file/still-bf1db8c282146a721ec826486bdcad1a.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_031_2fdda306af_likes=253&views=51.4k.png",
+      "likes": 253,
+      "views": 51400,
+      "like_rate": 0.004922,
+      "wilson_lb_95": 0.004353,
+      "reach_score": 38.77,
+      "quality_score": 67.36,
+      "true_traction_score": 51.1,
+      "lift_diagnostic": 1.485,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/49715077/file/1841682e3721886effed81032f8a5cb1.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

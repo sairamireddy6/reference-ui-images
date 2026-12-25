@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI image generator",
+  "website_url": "https://dribbble.com/search/ai-image-generator-website-design",
+  "missing_metrics_count": 16,
+  "total_ranked": 36,
+  "total_likes": 1430,
+  "total_views": 430821,
+  "baseline_rate": 0.003319,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_013_2ad94e5b41_likes=55&views=3.5k.png",
+      "likes": 55,
+      "views": 3500,
+      "like_rate": 0.015714,
+      "wilson_lb_95": 0.012093,
+      "reach_score": 57.13,
+      "quality_score": 100.0,
+      "true_traction_score": 75.59,
+      "lift_diagnostic": 3.434,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47820435/file/4ef221e585b8188f61ecdfb5b95e511f.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_034_3403ae04df_likes=60&views=7.1k.png",
+      "likes": 60,
+      "views": 7100,
+      "like_rate": 0.008451,
+      "wilson_lb_95": 0.006571,
+      "reach_score": 67.66,
+      "quality_score": 81.23,
+      "true_traction_score": 74.14,
+      "lift_diagnostic": 2.292,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/9509851/file/original-ff05f217df2ea673f7235cd5ec6b140d.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_015_f17d38777f_likes=104&views=16.8k.png",
+      "likes": 104,
+      "views": 16800,
+      "like_rate": 0.00619,
+      "wilson_lb_95": 0.005112,
+      "reach_score": 80.49,
+      "quality_score": 63.19,
+      "true_traction_score": 71.32,
+      "lift_diagnostic": 2.185,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/45922674/file/000bd1771da5b1c0d02a44f1fa75857d.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

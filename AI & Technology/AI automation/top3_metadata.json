@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI automation",
+  "website_url": "https://dribbble.com/search/ai-automation-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 1499,
+  "total_views": 314964,
+  "baseline_rate": 0.004759,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_013_2422b04619_likes=161&views=21.7k.jpg",
+      "likes": 161,
+      "views": 21700,
+      "like_rate": 0.007419,
+      "wilson_lb_95": 0.006362,
+      "reach_score": 96.41,
+      "quality_score": 73.67,
+      "true_traction_score": 84.28,
+      "lift_diagnostic": 2.234,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/45920589/file/0fe31f517a9859e7942fff8efa512dd1.jpg?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_004_5ccd989e7e_likes=139&views=20.6k.png",
+      "likes": 139,
+      "views": 20600,
+      "like_rate": 0.006748,
+      "wilson_lb_95": 0.005718,
+      "reach_score": 95.48,
+      "quality_score": 66.21,
+      "true_traction_score": 79.51,
+      "lift_diagnostic": 2.009,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/46733848/file/still-2d08f202d514ec5467cbbe2b405f6447.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_020_42a015fa3b_likes=80&views=10.6k.png",
+      "likes": 80,
+      "views": 10600,
+      "like_rate": 0.007547,
+      "wilson_lb_95": 0.006069,
+      "reach_score": 83.51,
+      "quality_score": 70.28,
+      "true_traction_score": 76.61,
+      "lift_diagnostic": 1.946,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/46706541/file/0e8181ca8877d5eb3c8b3eff0946e647.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

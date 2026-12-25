@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI SaaS platform",
+  "website_url": "https://dribbble.com/search/ai-saas-platform-website-design",
+  "missing_metrics_count": 18,
+  "total_ranked": 36,
+  "total_likes": 4295,
+  "total_views": 712956,
+  "baseline_rate": 0.006024,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_019_572e3d44b7_likes=172&views=8.8k.png",
+      "likes": 172,
+      "views": 8800,
+      "like_rate": 0.019545,
+      "wilson_lb_95": 0.016856,
+      "reach_score": 64.36,
+      "quality_score": 100.0,
+      "true_traction_score": 80.23,
+      "lift_diagnostic": 2.856,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48664705/file/still-a0cf9b0071976af869a9e50cc81c988f.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_032_8cfcffd113_likes=158&views=8.4k.jpg",
+      "likes": 158,
+      "views": 8400,
+      "like_rate": 0.01881,
+      "wilson_lb_95": 0.016117,
+      "reach_score": 63.38,
+      "quality_score": 98.84,
+      "true_traction_score": 79.15,
+      "lift_diagnostic": 2.725,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49077801/file/36511b81446ede59b2af966ff152cdcd.jpg?crop=0x0-1600x1200&resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_033_b5fe598a6f_likes=127&views=9.3k.png",
+      "likes": 127,
+      "views": 9300,
+      "like_rate": 0.013656,
+      "wilson_lb_95": 0.01149,
+      "reach_score": 65.53,
+      "quality_score": 69.71,
+      "true_traction_score": 67.59,
+      "lift_diagnostic": 2.016,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48551242/file/still-b90c4dd8070c3eacd5fc28d67e73142d.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

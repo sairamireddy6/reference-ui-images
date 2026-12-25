@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI coding assistant",
+  "website_url": "https://dribbble.com/search/ai-coding-assistant-website-design",
+  "missing_metrics_count": 19,
+  "total_ranked": 36,
+  "total_likes": 3238,
+  "total_views": 2161042,
+  "baseline_rate": 0.001498,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_013_8761c028f4_likes=171&views=23.3k.jpg",
+      "likes": 171,
+      "views": 23300,
+      "like_rate": 0.007339,
+      "wilson_lb_95": 0.006321,
+      "reach_score": 70.91,
+      "quality_score": 68.94,
+      "true_traction_score": 69.92,
+      "lift_diagnostic": 2.051,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47584643/file/aa21ce5dda7f9a904b21a750625aa43c.jpg?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_025_ce20a2a59b_likes=197&views=31.9k.jpg",
+      "likes": 197,
+      "views": 31900,
+      "like_rate": 0.006176,
+      "wilson_lb_95": 0.005373,
+      "reach_score": 81.19,
+      "quality_score": 57.69,
+      "true_traction_score": 68.44,
+      "lift_diagnostic": 1.89,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48003926/file/7ef08694461cef08f519ffbf59aed48a.jpg?crop=0x0-1600x1200&resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_004_20047f0e76_likes=114&views=11.5k.png",
+      "likes": 114,
+      "views": 11500,
+      "like_rate": 0.009913,
+      "wilson_lb_95": 0.008259,
+      "reach_score": 47.8,
+      "quality_score": 91.95,
+      "true_traction_score": 66.3,
+      "lift_diagnostic": 2.261,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/48133266/file/cfe877c1ee391cb640d95f94345c2e33.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Robotics company",
+  "website_url": "https://dribbble.com/search/robotics-company-website-design",
+  "missing_metrics_count": 17,
+  "total_ranked": 36,
+  "total_likes": 4817,
+  "total_views": 1904954,
+  "baseline_rate": 0.002529,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_034_ce6b9638fc_likes=171&views=15.6k.png",
+      "likes": 171,
+      "views": 15600,
+      "like_rate": 0.010962,
+      "wilson_lb_95": 0.009444,
+      "reach_score": 58.45,
+      "quality_score": 100.0,
+      "true_traction_score": 76.46,
+      "lift_diagnostic": 2.801,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49018902/file/b55c02ccf04ac153bcb1554e1bf8f092.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_008_ebb9fbb916_likes=100&views=13.6k.png",
+      "likes": 100,
+      "views": 13600,
+      "like_rate": 0.007353,
+      "wilson_lb_95": 0.00605,
+      "reach_score": 56.28,
+      "quality_score": 97.96,
+      "true_traction_score": 74.25,
+      "lift_diagnostic": 1.834,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49313639/file/still-4411e9b5fa5188f6f6fff16cba519381.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_030_63484f9b82_likes=284&views=58.9k.png",
+      "likes": 284,
+      "views": 58900,
+      "like_rate": 0.004822,
+      "wilson_lb_95": 0.004294,
+      "reach_score": 79.5,
+      "quality_score": 68.96,
+      "true_traction_score": 74.05,
+      "lift_diagnostic": 1.557,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48956237/file/still-0b5c3413fbe241c355df242ec1f2881a.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

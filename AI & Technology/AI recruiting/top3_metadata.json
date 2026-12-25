@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI recruiting",
+  "website_url": "https://dribbble.com/search/ai-recruiting-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 2123,
+  "total_views": 310177,
+  "baseline_rate": 0.006844,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_014_1e8eba5332_likes=141&views=5k.png",
+      "likes": 141,
+      "views": 5000,
+      "like_rate": 0.0282,
+      "wilson_lb_95": 0.023961,
+      "reach_score": 60.16,
+      "quality_score": 100.0,
+      "true_traction_score": 77.56,
+      "lift_diagnostic": 4.548,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47947843/file/f1e9a02ca067afa6b09e3cffed6311f8.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_002_6c8b661e27_likes=164&views=15.4k.png",
+      "likes": 164,
+      "views": 15400,
+      "like_rate": 0.010649,
+      "wilson_lb_95": 0.009146,
+      "reach_score": 88.69,
+      "quality_score": 63.14,
+      "true_traction_score": 74.83,
+      "lift_diagnostic": 2.053,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48738215/file/ff19782ae79384a9cea8211beadb6e0b.png?resize=840x&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_023_eac44df6a2_likes=149&views=15.7k.png",
+      "likes": 149,
+      "views": 15700,
+      "like_rate": 0.00949,
+      "wilson_lb_95": 0.008089,
+      "reach_score": 89.18,
+      "quality_score": 55.76,
+      "true_traction_score": 70.52,
+      "lift_diagnostic": 1.836,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/46398824/file/e0206a34f3c916ea28e4886723050e61.png?crop=0x0-3201x2401&resize=2048x1536&vertical=center"
+    }
+  ]
+}

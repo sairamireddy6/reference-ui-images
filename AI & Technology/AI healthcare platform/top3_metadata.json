@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI healthcare platform",
+  "website_url": "https://dribbble.com/search/ai-healthcare-platform-website-design",
+  "missing_metrics_count": 17,
+  "total_ranked": 36,
+  "total_likes": 5353,
+  "total_views": 1592300,
+  "baseline_rate": 0.003362,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_005_aec33ce776_likes=289&views=32.4k.png",
+      "likes": 289,
+      "views": 32400,
+      "like_rate": 0.00892,
+      "wilson_lb_95": 0.007953,
+      "reach_score": 58.31,
+      "quality_score": 67.09,
+      "true_traction_score": 62.54,
+      "lift_diagnostic": 1.754,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/49361231/file/still-0649b68e8e3d9ade7c507dcf577f1f1c.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_019_383366ca30_likes=175&views=18.4k.png",
+      "likes": 175,
+      "views": 18400,
+      "like_rate": 0.009511,
+      "wilson_lb_95": 0.008207,
+      "reach_score": 44.93,
+      "quality_score": 69.61,
+      "true_traction_score": 55.93,
+      "lift_diagnostic": 1.555,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/49324969/file/737d53a9fe283220c8b833eb7559ef7e.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_003_a038b9a3b3_likes=138&views=13k.png",
+      "likes": 138,
+      "views": 13000,
+      "like_rate": 0.010615,
+      "wilson_lb_95": 0.008993,
+      "reach_score": 36.72,
+      "quality_score": 77.39,
+      "true_traction_score": 53.31,
+      "lift_diagnostic": 1.55,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/49867678/file/still-f60161d2fc8980a28493579d07f7a11c.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

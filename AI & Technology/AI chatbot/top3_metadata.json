@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI chatbot",
+  "website_url": "https://dribbble.com/search/ai-chatbot-website-design",
+  "missing_metrics_count": 14,
+  "total_ranked": 36,
+  "total_likes": 1536,
+  "total_views": 465310,
+  "baseline_rate": 0.003301,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_022_c69f49ec68_likes=312&views=31.2k.png",
+      "likes": 312,
+      "views": 31200,
+      "like_rate": 0.01,
+      "wilson_lb_95": 0.008955,
+      "reach_score": 94.17,
+      "quality_score": 100.0,
+      "true_traction_score": 97.04,
+      "lift_diagnostic": 3.775,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/18207748/file/original-6f475ec55296c3ab3de70084c928ed75.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_004_2ef6670d7a_likes=99&views=7.7k.png",
+      "likes": 99,
+      "views": 7700,
+      "like_rate": 0.012857,
+      "wilson_lb_95": 0.010573,
+      "reach_score": 60.82,
+      "quality_score": 100.0,
+      "true_traction_score": 77.99,
+      "lift_diagnostic": 5.347,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48821404/file/e1acdafe5dc99adaeba42989a283d101.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_031_65779d9a03_likes=56&views=4.9k.jpg",
+      "likes": 56,
+      "views": 4900,
+      "like_rate": 0.011429,
+      "wilson_lb_95": 0.008812,
+      "reach_score": 50.05,
+      "quality_score": 99.6,
+      "true_traction_score": 70.6,
+      "lift_diagnostic": 4.904,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/44628496/file/24987cb21aebb28f9e30fa79a74ffe33.jpg?resize=2048x1536&vertical=center"
+    }
+  ]
+}

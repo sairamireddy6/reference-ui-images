@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Blockchain platform",
+  "website_url": "https://dribbble.com/search/blockchain-platform-website-design",
+  "missing_metrics_count": 16,
+  "total_ranked": 36,
+  "total_likes": 5702,
+  "total_views": 1209200,
+  "baseline_rate": 0.004716,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_024_c0fe99acb9_likes=180&views=8k.png",
+      "likes": 180,
+      "views": 8000,
+      "like_rate": 0.0225,
+      "wilson_lb_95": 0.019472,
+      "reach_score": 35.38,
+      "quality_score": 97.54,
+      "true_traction_score": 58.74,
+      "lift_diagnostic": 2.761,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/48067575/file/46a65e227e99a5e61c3b44f8de2d61fa.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_025_78c8e18a40_likes=180&views=11k.png",
+      "likes": 180,
+      "views": 11000,
+      "like_rate": 0.016364,
+      "wilson_lb_95": 0.014156,
+      "reach_score": 43.0,
+      "quality_score": 70.26,
+      "true_traction_score": 54.97,
+      "lift_diagnostic": 2.216,
+      "profile": "High-Conversion",
+      "source_url": "https://cdn.dribbble.com/userupload/48027071/file/still-f63f865ee3520d309543c23f82361c90.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_014_23d4ca0b76_likes=300&views=30k.png",
+      "likes": 300,
+      "views": 30000,
+      "like_rate": 0.01,
+      "wilson_lb_95": 0.008935,
+      "reach_score": 67.03,
+      "quality_score": 43.47,
+      "true_traction_score": 53.98,
+      "lift_diagnostic": 1.846,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/43850634/file/original-8f2ea99c7db0bf8e4039de9973873c2b.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

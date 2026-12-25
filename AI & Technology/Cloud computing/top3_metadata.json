@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Cloud computing",
+  "website_url": "https://dribbble.com/search/cloud-computing-website-design",
+  "missing_metrics_count": 15,
+  "total_ranked": 36,
+  "total_likes": 2457,
+  "total_views": 468498,
+  "baseline_rate": 0.005244,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_026_d869c1e7f8_likes=228&views=16.2k.png",
+      "likes": 228,
+      "views": 16200,
+      "like_rate": 0.014074,
+      "wilson_lb_95": 0.012372,
+      "reach_score": 78.02,
+      "quality_score": 83.63,
+      "true_traction_score": 80.77,
+      "lift_diagnostic": 3.024,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/49039141/file/still-3328cf28ea5fe0468aeb16bf081cf82a.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_007_b6e871f0c4_likes=151&views=12.3k.png",
+      "likes": 151,
+      "views": 12300,
+      "like_rate": 0.012276,
+      "wilson_lb_95": 0.010477,
+      "reach_score": 73.42,
+      "quality_score": 70.82,
+      "true_traction_score": 72.11,
+      "lift_diagnostic": 2.606,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/46496922/file/8a3ba9c691a88576e58c7b2a3be6d67e.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_030_4301439a41_likes=77&views=2.8k.png",
+      "likes": 77,
+      "views": 2800,
+      "like_rate": 0.0275,
+      "wilson_lb_95": 0.02206,
+      "reach_score": 48.72,
+      "quality_score": 100.0,
+      "true_traction_score": 69.8,
+      "lift_diagnostic": 5.471,
+      "profile": "Moderate",
+      "source_url": "https://cdn.dribbble.com/userupload/49379578/file/still-e09d74d4db7c4560071ff3d9a3d2f8a4.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

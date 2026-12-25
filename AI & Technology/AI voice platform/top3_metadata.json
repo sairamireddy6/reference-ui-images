@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "AI voice platform",
+  "website_url": "https://dribbble.com/search/ai-voice-platform-website-design",
+  "missing_metrics_count": 14,
+  "total_ranked": 36,
+  "total_likes": 2563,
+  "total_views": 497630,
+  "baseline_rate": 0.00515,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_018_d1df1bed19_likes=165&views=10.2k.png",
+      "likes": 165,
+      "views": 10200,
+      "like_rate": 0.016176,
+      "wilson_lb_95": 0.013904,
+      "reach_score": 72.51,
+      "quality_score": 97.08,
+      "true_traction_score": 83.9,
+      "lift_diagnostic": 2.662,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/48443319/file/365f38a21829902e21c4f8b967f8d55c.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_022_88b3133af4_likes=142&views=9.9k.png",
+      "likes": 142,
+      "views": 9900,
+      "like_rate": 0.014343,
+      "wilson_lb_95": 0.012182,
+      "reach_score": 71.42,
+      "quality_score": 83.95,
+      "true_traction_score": 77.43,
+      "lift_diagnostic": 2.347,
+      "profile": "Balanced Winner",
+      "source_url": "https://cdn.dribbble.com/userupload/47064668/file/22a7bc42ffee9240d931621b37eb2436.png?crop=0x0-3201x2401&resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_012_63d8b0c1e9_likes=180&views=15.8k.png",
+      "likes": 180,
+      "views": 15800,
+      "like_rate": 0.011392,
+      "wilson_lb_95": 0.009852,
+      "reach_score": 88.42,
+      "quality_score": 66.17,
+      "true_traction_score": 76.49,
+      "lift_diagnostic": 2.029,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/45430721/file/ccf2e36fe3dbd666ca6c827c071e282b.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}

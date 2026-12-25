@@ -1,0 +1,55 @@
+{
+  "algorithm": "True Traction Score 2.0 (Reach 50% x 95% Wilson LB Quality 50%, P5-P95 robust norm)",
+  "category": "AI & Technology",
+  "concept": "Machine learning platform",
+  "website_url": "https://dribbble.com/search/machine-learning-platform-website-design",
+  "missing_metrics_count": 18,
+  "total_ranked": 36,
+  "total_likes": 5650,
+  "total_views": 1778412,
+  "baseline_rate": 0.003177,
+  "top_images": [
+    {
+      "rank": 1,
+      "filename": "image_025_d859942154_likes=179&views=9.7k.png",
+      "likes": 179,
+      "views": 9700,
+      "like_rate": 0.018454,
+      "wilson_lb_95": 0.01596,
+      "reach_score": 56.82,
+      "quality_score": 99.24,
+      "true_traction_score": 75.09,
+      "lift_diagnostic": 2.718,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48812116/file/still-87cd2769cf99fd7c70fd2ae2044e0a89.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 2,
+      "filename": "image_030_876b6f30da_likes=177&views=9.3k.png",
+      "likes": 177,
+      "views": 9300,
+      "like_rate": 0.019032,
+      "wilson_lb_95": 0.016447,
+      "reach_score": 56.2,
+      "quality_score": 100.0,
+      "true_traction_score": 74.97,
+      "lift_diagnostic": 2.781,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/48776583/file/9074dd10e7092055a1889b3fb48717bc.png?resize=2048x1536&vertical=center"
+    },
+    {
+      "rank": 3,
+      "filename": "image_018_285c6a0713_likes=175&views=9k.png",
+      "likes": 175,
+      "views": 9000,
+      "like_rate": 0.019444,
+      "wilson_lb_95": 0.01679,
+      "reach_score": 55.72,
+      "quality_score": 100.0,
+      "true_traction_score": 74.65,
+      "lift_diagnostic": 2.824,
+      "profile": "Strong Balanced",
+      "source_url": "https://cdn.dribbble.com/userupload/47418929/file/61710e1cb5700f30665011433abd9807.png?resize=2048x1536&vertical=center"
+    }
+  ]
+}
